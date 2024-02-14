@@ -14,11 +14,3 @@ Análisis
 Diseño UML de la solución
 * Diseño UML de la solución
 -----
-
-Formatos
-* Listado de requerimientos
-* Casos de uso
-* Caso de uso 
-* Lista Historias de usuario
-* Historia de usuario
------
