@@ -16,6 +16,8 @@
 |        | El sistema permitirá al cliente visualizar los pagos realizados, la mora generada y el saldo pendiente de sus créditos. Esta información estará disponible en la cuenta en línea del cliente y se mostrará en una interfaz fácil de entender. Los datos se recuperarán de la base de datos del sistema y se presentarán de manera clara y ordenada. Los créditos cerrados no podrán se visualizados |         |                   |
 | RF-08  | Cancelación y Cierre de Crédito                           |         | Cliente           |
 |        | El sistema permitirá al cliente cancelar un crédito en cualquier momento. Después de la cancelación, se registrará la fecha de cierre del crédito en la base de datos del sistema y se deshabilitará la visualización del crédito para el cliente. Todos los datos relacionados con el crédito cancelado se conservarán en la base de datos para fines de auditoría y seguimiento. |         |                   |
+| RF-09  | Creación y envío de Paz y Salvo                           |         | Sistema           |
+|        | El sistema enviara un paz y salvo al cliente por correo, registrando la fecha. |         |                   |
 
 
 
