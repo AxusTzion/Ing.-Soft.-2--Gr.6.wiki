@@ -3,7 +3,11 @@
 | RF-01  | Registro de Cliente y Formulario de Solicitud de Crédito |         | Cliente           |
 |        | El sistema permitirá que el cliente complete un formulario de solicitud de crédito en línea. El formulario incluirá campos como nombre, apellido, número de identificación, dirección, ingresos mensuales, tipo de crédito solicitado y otros detalles relevantes. |         |                   |
 | RF-02  | Evaluación y Aprobación de Crédito                        |         |           Sistema        |
-|        | El sistema evaluará la solicitud de crédito utilizando los datos proporcionados por el cliente, como ingresos mensuales y tipo de crédito solicitado. La aprobación se basará en reglas predefinidas que establecen los criterios de elegibilidad. |         |                   |
+|        | El sistema evaluará la solicitud de crédito utilizando los datos proporcionados por el cliente, como ingresos mensuales y tipo de crédito solicitado. La aprobación se basará en reglas predefinidas que establecen los criterios de elegibilidad, tales como: 
+1. La cuota no debe sobre pasar el 70% del ingreso reportado por el cliente. 
+2. Si el cliente ya cuenta con un crédito con el banco, la cuota mensual restada de sus ingresos no debe sobre pasar el 70% para la cuota del nuevo crédito.
+
+ |         |                   |
 | RF-03  | Generación de Documento de Aprobación                      |         |       Sistema            |
 |        | Después de aprobar el crédito, el sistema generará un documento de aprobación que incluirá el nombre del cliente, el monto del crédito aprobado, la tasa de interés, el plazo, la fecha de pago programada y los detalles del funcionario que aprobó el crédito. Este documento se almacenará en la base de datos del sistema, y se enviara por correo al cliente. |         |                   |
 | RF-04  | Cálculo de Cuotas Mensuales                                |     |          Sistema         |
