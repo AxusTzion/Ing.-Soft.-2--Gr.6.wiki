@@ -17,7 +17,7 @@
 | RF-08  | Cancelación y Cierre de Crédito                           |         | Cliente           |
 |        | El sistema permitirá al cliente cancelar un crédito en cualquier momento. Después de la cancelación, se registrará la fecha de cierre del crédito en la base de datos del sistema y se deshabilitará la visualización del crédito para el cliente. Todos los datos relacionados con el crédito cancelado se conservarán en la base de datos para fines de auditoría y seguimiento. |         |                   |
 | RF-09  | Creación y envío de Paz y Salvo                           |         | Sistema           |
-|        | El sistema enviara un paz y salvo al cliente por correo, registrando la fecha. |         |                   |
+|        | El sistema enviara un paz y salvo al cliente por correo, registrando la fecha de finalización, información de pago, nombre de cliente. |         |                   |
 
 
 
