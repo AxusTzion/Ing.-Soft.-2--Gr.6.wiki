@@ -4,4 +4,4 @@ Proyecto 1
 |-----|----|-----|
 |BRAYAN ROLANDO OVALLE SANDOVAL| bovalles@ucentral.edu.co| Desarrollador|
 |JUAN CAMILO VELASCO VEGA| jvelascov1@ucentral.edu.co| Diseñador|
-| Giovanny Alexander Briceño | @vinnikam | Docente |
+| Giovanny Alexander Briceño | [vinni9@gmail.com](mailto:vinni9@gmail.com) | Docente |
