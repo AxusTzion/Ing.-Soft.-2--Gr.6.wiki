@@ -1,5 +1,5 @@
 Dailys Sprint 1
-| Numero | Fecha - Hora | Evidencia | Asistentes |
+| Numero | Fecha - Hora | Evidencia |
 |-----|-----|----|-----|
-|1|04-04-2024 8:30pm || Brayan Ovalle|
-|1|04-04-2024 8:30pm || Juan Velasco| 
+|1|04-04-2024 8:30pm || 
+|1|04-04-2024 8:30pm || 
