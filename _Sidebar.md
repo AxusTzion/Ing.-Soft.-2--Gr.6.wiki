@@ -14,4 +14,4 @@ Diseño UML de la solución
 -----
 Spring 1
 * [Dailys1](Dailys)
-* [Dailys2](Dailys)
+* [Dailys2](Dailys2)
