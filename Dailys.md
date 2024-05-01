@@ -11,3 +11,6 @@ Dailys Sprint 1
 |8|18-04-2024 11:00pm |[Daily.8.docx](https://github.com/AxusTzion/Ing.-Soft.-2--Gr.6/files/15084033/Daily.8.docx)| 
 |9|20-04-2024 11:00pm |[Daily.9.docx](https://github.com/AxusTzion/Ing.-Soft.-2--Gr.6/files/15084034/Daily.9.docx)| 
 
+Dailys Sprint 2
+| Numero | Fecha - Hora | Evidencia |
+|-----|-----|----|
