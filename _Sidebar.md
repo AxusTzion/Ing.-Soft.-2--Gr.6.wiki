@@ -13,4 +13,5 @@ Diseño UML de la solución
 * [Diseño UML de la solución](DiseñoUMLdelasolución)
 -----
 Spring 1
-* [Dailys](Dailys)
+* [Dailys1](Dailys)
+* [Dailys2](Dailys)
