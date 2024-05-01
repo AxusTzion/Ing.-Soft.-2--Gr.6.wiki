@@ -17,3 +17,4 @@ Spring 1
 -----
 Spring 2
 * [Dailys2](Dailys2)
+* [Planning](Planning)
