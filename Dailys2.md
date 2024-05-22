@@ -9,3 +9,6 @@ Dailys Sprint 2
 |6|11-05-2024 8:30pm |[Dailies.15.docx](https://github.com/AxusTzion/Ing.-Soft.-2--Gr.6/files/15342540/Dailies.15.docx)| 
 |7|13-05-2024 8:30pm |[Dailies.16.docx](https://github.com/AxusTzion/Ing.-Soft.-2--Gr.6/files/15342542/Dailies.16.docx)| 
 |8|15-05-2024 8:30pm |[Dailies.17.docx](https://github.com/AxusTzion/Ing.-Soft.-2--Gr.6/files/15342544/Dailies.17.docx)| 
+|9|17-05-2024 8:30pm |[Dailies.17.docx](https://github.com/AxusTzion/Ing.-Soft.-2--Gr.6/files/15396977/Dailies.17.docx)| 
+|10|19-05-2024 8:30pm |[Dailies.18.docx](https://github.com/AxusTzion/Ing.-Soft.-2--Gr.6/files/15396979/Dailies.18.docx)| 
+|11|21-05-2024 8:30pm |[Dailies.19.docx](https://github.com/AxusTzion/Ing.-Soft.-2--Gr.6/files/15396981/Dailies.19.docx)| 
